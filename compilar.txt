@@ -1,0 +1,1 @@
+g++ --std=c++17 -o game.exe src/*.cpp src/ASCII_Engine/*.cpp src/ASCII_Engine/Core/*.cpp src/ASCII_Engine/utils/*.cpp
